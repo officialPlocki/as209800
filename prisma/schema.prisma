@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+/// Einzelmessung pro Ping-Zyklus (Retention: 30 Tage, siehe lib/downtime-tracker.js).
+model PingProbe {
+  id           String   @id @default(cuid())
+  datacenterId String
+  targetIp     String
+  checkedAt    DateTime
+  success      Boolean
+  latencyMs    Float?
+
+  @@index([datacenterId, targetIp, checkedAt])
+  @@index([checkedAt])
+}

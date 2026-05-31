@@ -1,0 +1,41 @@
+{
+  "name": "as209800-net",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "prebuild": "node scripts/sync-world-atlas.mjs",
+    "postinstall": "node scripts/sync-world-atlas.mjs && prisma generate",
+    "dev": "node scripts/sync-world-atlas.mjs && node server.mjs --dev",
+    "build": "next build",
+    "start": "node server.mjs --prod",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "better-sqlite3": "^12.9.0",
+    "d3-geo": "^3.1.1",
+    "dotenv": "^16.6.1",
+    "leaflet": "^1.9.4",
+    "next": "15.0.3",
+    "node-ipinfo": "^4.4.0",
+    "nodejs-traceroute": "^2.0.1",
+    "ping": "^1.0.0",
+    "prisma": "^7.8.0",
+    "react": "19.0.0-rc-66855b96-20241106",
+    "react-dom": "19.0.0-rc-66855b96-20241106",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/topojson-client": "^3.1.5",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5"
+  }
+}
