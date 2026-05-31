@@ -1,11 +1,11 @@
-# AS209800 ASN-Seite (Next.js 15)
+# AS209800 ASN-Seite (Next.js 16)
 
 Eine schlichte, terminal-inspirierte Info-Seite für ein Autonomous System –
 strukturell angelehnt an `as204464.net`, aber mit eigener Identität für AS209800.
 
 ## Stack
 
-- Next.js 15 (App Router)
+- Next.js 16 (App Router)
 - React 19
 - TypeScript
 - Tailwind CSS 3
